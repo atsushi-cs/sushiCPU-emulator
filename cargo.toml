@@ -1,0 +1,5 @@
+# Cargo.toml
+[package]
+name = "riscv-emu"
+version = "1.85.0"
+edition = "2024"
